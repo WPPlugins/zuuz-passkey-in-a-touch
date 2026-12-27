@@ -1,0 +1,101 @@
+.pit-login { margin: 0 0 16px; }
+.pit-login-button.button {
+	display: flex; align-items: center; justify-content: center; gap: 8px;
+	width: 100%; min-height: 44px; font-size: 15px; font-weight: 600;
+	border-radius: 8px; border-color: #2563eb; background: #2563eb; color: #fff;
+	transition: background-color .15s cubic-bezier(.2, .7, .2, 1);
+}
+.pit-login-button.button:hover, .pit-login-button.button:focus { border-color: #1d4ed8; background: #1d4ed8; color: #fff; }
+.pit-login-button.button:focus { box-shadow: 0 0 0 2px #fff, 0 0 0 4px #2563eb; }
+.pit-icon {
+	width: 18px; height: 18px; flex: none;
+	background: currentColor;
+	-webkit-mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23000' stroke-width='2'%3E%3Ccircle cx='12' cy='12' r='9.5'/%3E%3Ccircle cx='12' cy='12' r='5.5'/%3E%3Ccircle cx='12' cy='12' r='2' fill='%23000' stroke='none'/%3E%3C/svg%3E") center / contain no-repeat;
+	mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23000' stroke-width='2'%3E%3Ccircle cx='12' cy='12' r='9.5'/%3E%3Ccircle cx='12' cy='12' r='5.5'/%3E%3Ccircle cx='12' cy='12' r='2' fill='%23000' stroke='none'/%3E%3C/svg%3E") center / contain no-repeat;
+}
+.pit-or { display: flex; align-items: center; gap: 10px; margin: 16px 0 0; color: #8a847c; font-size: 12px; }
+.pit-or::before, .pit-or::after { content: ""; flex: 1; border-top: 1px solid rgba(28, 27, 25, .12); }
+.pit-message:empty { display: none; }
+.pit-message { margin: 8px 0 0; color: #d63638; }
+.pit-message.pit-ok { color: #00a32a; }
+.pit-table { max-width: 720px; margin-top: 8px; }
+.pit-badge { display: inline-block; margin-left: 6px; padding: 0 6px; border-radius: 8px; background: #f0f0f1; color: #50575e; font-size: 11px; }
+.pit-actions { white-space: nowrap; text-align: right; }
+.pit-add-row #pit-name { margin: 4px 8px 4px 0; }
+.pit-admin-table { max-width: 1000px; }
+.pit-admin-table form { margin: 0; }
+.pit-about { max-width: 820px; }
+.pit-about-title small { font-weight: 400; color: #646970; margin-left: 6px; }
+.pit-box { background: #fff; border: 1px solid #c3c4c7; padding: 4px 20px 8px; margin: 16px 0; }
+.pit-author th { text-align: left; padding: 3px 16px 3px 0; vertical-align: top; }
+.pit-author td { padding: 3px 0; }
+.pit-upsell { border-left: 4px solid #2271b1; background: #f0f6fc; padding: 2px 12px; max-width: 820px; }
+.pit-pro-badge { display: inline-block; padding: 1px 7px; border-radius: 999px; background: #eef3fe; color: #1d4ed8; font-size: 10px; font-weight: 600; line-height: 1.6; vertical-align: middle; }
+.pit-front { margin: 0 0 1em; }
+.pit-front .pit-login-button { display: inline-flex; align-items: center; justify-content: center; gap: 8px; min-height: 44px; padding: 0 18px; font-weight: 600; cursor: pointer; }
+.pit-recovery { margin-top: 20px; }
+.pit-codes { background: #f6f7f7; border: 1px solid #dcdcde; padding: 10px 14px; font-size: 14px; line-height: 1.8; max-width: 260px; }
+.pit-hint { font-size: 12px; color: #646970; margin: -8px 0 16px; }
+.pit-log-bad td { color: #b32d2e; }
+.pit-ua { max-width: 220px; }
+.pit-stats { display: flex; flex-wrap: wrap; gap: 16px; margin: 12px 0 20px; max-width: 1000px; }
+.pit-stat { flex: 1 1 280px; background: #fff; border: 1px solid #c3c4c7; padding: 14px 16px; }
+.pit-stat-value { display: block; font-size: 28px; font-weight: 600; line-height: 1.2; }
+.pit-stat-label { display: block; color: #50575e; margin: 4px 0 10px; }
+.pit-bar { display: block; height: 6px; background: #f0f0f1; border-radius: 3px; overflow: hidden; }
+.pit-bar span { display: block; height: 100%; background: #2563eb; border-radius: 3px; }
+.pit-2fa, .pit-sessions { margin-top: 20px; }
+.pit-bound .pit-login-button { display: flex; align-items: center; justify-content: center; gap: 8px; width: 100%; min-height: 44px; }
+.pit-bound .message { margin-bottom: 16px; }
+.pit-recovery-form { margin-top: 16px; }
+.pit-recovery-form summary { cursor: pointer; color: #2271b1; }
+.pit-cancel { margin-top: 16px; font-size: 13px; }
+.pit-manage .pit-table { width: 100%; }
+
+/* ------------------------------------------------------------------ */
+/* ZuuZ look for the plugin's own screens. Every rule is scoped to the  */
+/* plugin's containers, so WordPress' own interface is left alone.      */
+/* ------------------------------------------------------------------ */
+.pit-settings, .pit-profile-card {
+	--pit-surface: #fff; --pit-sunk: #f4f2ee; --pit-ink: #1c1b19; --pit-ink-2: #57534e; --pit-ink-3: #8a847c;
+	--pit-line: rgba(28, 27, 25, .09); --pit-line-2: rgba(28, 27, 25, .16); --pit-accent: #2563eb; --pit-accent-ink: #1d4ed8;
+}
+.pit-settings { max-width: 1040px; color: var(--pit-ink-2); }
+.pit-settings .pit-head { display: flex; align-items: center; gap: 14px; margin: 18px 0 22px; }
+.pit-settings .pit-head img { width: 44px; height: 44px; border-radius: 11px; flex: none; }
+.pit-settings .pit-head h1 { margin: 0; padding: 0; font-size: 24px; font-weight: 500; line-height: 1.2; letter-spacing: -.01em; color: var(--pit-ink); }
+.pit-settings .pit-head p { margin: 2px 0 0; font-size: 13px; color: var(--pit-ink-3); }
+.pit-settings .nav-tab-wrapper { display: flex; gap: 4px; margin: 0 0 22px; padding: 0; border-bottom: 1px solid var(--pit-line-2); }
+.pit-settings .nav-tab { margin: 0 0 -1px; padding: 8px 14px; border: 0; border-bottom: 2px solid transparent; background: none; color: var(--pit-ink-2); font-size: 14px; font-weight: 500; }
+.pit-settings .nav-tab:hover { background: none; color: var(--pit-ink); }
+.pit-settings .nav-tab-active, .pit-settings .nav-tab-active:hover, .pit-settings .nav-tab-active:focus { border-bottom-color: var(--pit-accent); background: none; color: var(--pit-ink); }
+.pit-settings > p, .pit-settings .pit-intro { font-size: 14px; }
+.pit-settings h2 { margin: 30px 0 12px; font-size: 17px; font-weight: 500; color: var(--pit-ink); }
+.pit-settings code { padding: 1px 6px; border-radius: 4px; background: var(--pit-sunk); }
+.pit-settings .form-table { background: var(--pit-surface); border: 1px solid var(--pit-line); border-radius: 12px; border-collapse: separate; border-spacing: 0; }
+.pit-settings .form-table th { width: 220px; padding: 18px 20px; color: var(--pit-ink); font-weight: 500; }
+.pit-settings .form-table td { padding: 16px 20px 16px 0; }
+.pit-settings .form-table tr + tr th, .pit-settings .form-table tr + tr td { border-top: 1px solid var(--pit-line); }
+.pit-settings .form-table .description, .pit-settings .description { color: var(--pit-ink-3); }
+.pit-settings .button { border-radius: 8px; }
+.pit-settings .button-primary { border-color: var(--pit-accent); background: var(--pit-accent); }
+.pit-settings .button-primary:hover, .pit-settings .button-primary:focus { border-color: var(--pit-accent-ink); background: var(--pit-accent-ink); }
+.pit-settings p.submit .button-primary { min-height: 40px; padding: 0 20px; font-size: 14px; }
+.pit-settings .widefat { border: 1px solid var(--pit-line); border-radius: 12px; overflow: hidden; box-shadow: none; }
+.pit-settings .widefat thead th, .pit-settings .widefat thead td { border-bottom: 1px solid var(--pit-line); background: var(--pit-sunk); color: var(--pit-ink-2); font-weight: 500; }
+.pit-settings .widefat.striped > tbody > :nth-child(odd) { background: #fbfaf8; }
+.pit-settings .pit-stat, .pit-settings .pit-box { border: 1px solid var(--pit-line); border-radius: 12px; background: var(--pit-surface); }
+.pit-settings .pit-stat { padding: 18px 20px; }
+.pit-settings .pit-stat-value { color: var(--pit-ink); font-weight: 500; letter-spacing: -.01em; }
+.pit-settings .pit-stat-label { color: var(--pit-ink-3); }
+.pit-settings .pit-bar { background: var(--pit-sunk); }
+.pit-settings .pit-box { padding: 6px 22px 12px; }
+.pit-settings .pit-upsell { margin: 22px 0; padding: 14px 20px; border: 1px solid #d6e2fc; border-left-width: 1px; border-radius: 12px; background: #f5f8ff; }
+.pit-settings .notice { border-radius: 8px; }
+.pit-profile-card .pit-table, .pit-manage .pit-table { border: 1px solid rgba(28, 27, 25, .09); border-radius: 12px; overflow: hidden; box-shadow: none; }
+.pit-profile-card .button { border-radius: 8px; }
+.pit-badge { border-radius: 999px; background: #f4f2ee; color: #57534e; padding: 1px 8px; }
+.pit-logo { vertical-align: middle; margin-right: 8px; border-radius: 10px; }
+.pit-settings .pit-about-title { display: none; }
+.pit-profile-card .pit-table thead th, .pit-profile-card .pit-table thead td { width: auto; padding: 10px 12px; border-bottom: 1px solid rgba(28, 27, 25, .09); background: #f4f2ee; color: #57534e; font-weight: 500; }
+.pit-profile-card .pit-table td { padding: 10px 12px; }
